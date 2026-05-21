@@ -1,0 +1,34 @@
+### Get all BillDtos
+GET http://localhost:8080/restapi/BillDtos
+
+### Get a single BillDto with an id of 1
+GET http://localhost:8080/restapi/BillDtos/1
+
+### POST a new BillDto with valid data
+POST http://localhost:8080/restapi/BillDtos
+Content-Type: application/json
+
+{
+  "payeeName": "Me",
+  "paymentDue": "2025-04-15",
+  "paid": false,
+  "paymentAmount": 250.0
+}
+
+### Get a single BillDto with an id of 3
+GET http://localhost:8080/restapi/BillDtos/3
+
+### Update BillDto with an id of 3 with valid data
+PUT http://localhost:8080/restapi/BillDtos/3
+Content-Type: application/json
+
+{
+  "billId": 3,
+  "payeeName": "NotMe",
+  "paymentDue": "2025-05-01",
+  "paid": true,
+  "paymentAmount": 672.0
+}
+
+### Delete a BillDto with an id of 3
+DELETE http://localhost:8080/restapi/BillDtos/3
